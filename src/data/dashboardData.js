@@ -1,0 +1,91 @@
+export const data = {
+  kpiCards: [
+    { label: "Contatos Recebidos", value: "847", change: "+12%", trend: "up", icon: "\u{1F4AC}", sub: "este m\u00EAs" },
+    { label: "Taxa de Convers\u00E3o", value: "64%", change: "+3pp", trend: "up", icon: "\u{1F3AF}", sub: "or\u00E7amentos aprovados" },
+    { label: "Ticket M\u00E9dio (ARO)", value: "R$ 485", change: "+8%", trend: "up", icon: "\u{1F4B0}", sub: "por ordem de servi\u00E7o" },
+    { label: "\u00CDndice de Retrabalho", value: "2.1%", change: "-0.4pp", trend: "down", icon: "\u{1F527}", sub: "meta: < 3%" },
+    { label: "Satisfa\u00E7\u00E3o P\u00F3s-Servi\u00E7o", value: "4.7", change: "+0.2", trend: "up", icon: "\u2B50", sub: "de 5.0" },
+    { label: "Tempo M\u00E9dio Resposta", value: "8 min", change: "-3 min", trend: "down", icon: "\u26A1", sub: "1\u00AA resposta WhatsApp" },
+  ],
+  topServicos: [
+    { name: "Troca de \u00D3leo", qtd: 187, pct: 22 },
+    { name: "Alinhamento e Balanceamento", qtd: 143, pct: 17 },
+    { name: "Freios (Pastilha/Disco)", qtd: 128, pct: 15 },
+    { name: "Suspens\u00E3o", qtd: 95, pct: 11 },
+    { name: "Diagn\u00F3stico Eletr\u00F4nico", qtd: 78, pct: 9 },
+  ],
+  topProdutos: [
+    { name: "\u00D3leo Motor 5W30", qtd: 195 },
+    { name: "Pastilha de Freio", qtd: 134 },
+    { name: "Filtro de Ar", qtd: 112 },
+    { name: "Amortecedor", qtd: 87 },
+    { name: "Bateria 60Ah", qtd: 72 },
+  ],
+  volumeMensal: [
+    { mes: "Jan", contatos: 620, conversoes: 372, faturamento: 180 },
+    { mes: "Fev", contatos: 690, conversoes: 400, faturamento: 194 },
+    { mes: "Mar", contatos: 710, conversoes: 440, faturamento: 213 },
+    { mes: "Abr", contatos: 755, conversoes: 468, faturamento: 227 },
+    { mes: "Mai", contatos: 800, conversoes: 504, faturamento: 244 },
+    { mes: "Jun", contatos: 847, conversoes: 542, faturamento: 263 },
+  ],
+  reativacao: [
+    { mes: "Jan", enviados: 120, reativados: 11 },
+    { mes: "Fev", enviados: 135, reativados: 16 },
+    { mes: "Mar", enviados: 140, reativados: 19 },
+    { mes: "Abr", enviados: 155, reativados: 22 },
+    { mes: "Mai", enviados: 160, reativados: 26 },
+    { mes: "Jun", enviados: 170, reativados: 28 },
+  ],
+  conversaoOrcamento: [
+    { mes: "Jan", taxa: 60 },
+    { mes: "Fev", taxa: 58 },
+    { mes: "Mar", taxa: 62 },
+    { mes: "Abr", taxa: 62 },
+    { mes: "Mai", taxa: 63 },
+    { mes: "Jun", taxa: 64 },
+  ],
+  retornoClientes: { novos: 58, recorrentes: 42 },
+  satisfacao: [
+    { nota: "5 \u2B50", qtd: 312, pct: 62 },
+    { nota: "4 \u2B50", qtd: 126, pct: 25 },
+    { nota: "3 \u2B50", qtd: 40, pct: 8 },
+    { nota: "2 \u2B50", qtd: 15, pct: 3 },
+    { nota: "1 \u2B50", qtd: 10, pct: 2 },
+  ],
+  ticketMedioMensal: [
+    { mes: "Jan", valor: 410 },
+    { mes: "Fev", valor: 425 },
+    { mes: "Mar", valor: 448 },
+    { mes: "Abr", valor: 460 },
+    { mes: "Mai", valor: 472 },
+    { mes: "Jun", valor: 485 },
+  ],
+  retrabalhoMensal: [
+    { mes: "Jan", taxa: 3.8 },
+    { mes: "Fev", taxa: 3.2 },
+    { mes: "Mar", taxa: 2.9 },
+    { mes: "Abr", taxa: 2.5 },
+    { mes: "Mai", taxa: 2.5 },
+    { mes: "Jun", taxa: 2.1 },
+  ],
+};
+
+export const COLORS = {
+  primary: "#0F172A",
+  accent: "#F59E0B",
+  accentLight: "#FCD34D",
+  green: "#10B981",
+  red: "#EF4444",
+  blue: "#3B82F6",
+  purple: "#8B5CF6",
+  orange: "#F97316",
+  slate: "#64748B",
+  bg: "#F8FAFC",
+  card: "#FFFFFF",
+  border: "#E2E8F0",
+  chartColors: ["#F59E0B", "#3B82F6", "#10B981", "#8B5CF6", "#F97316"],
+};
+
+export const pieColors = ["#10B981", "#3B82F6"];
+export const satisfacaoColors = ["#10B981", "#22C55E", "#F59E0B", "#F97316", "#EF4444"];
